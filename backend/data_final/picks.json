@@ -1,6 +1,170 @@
 {
-  "date": "2026-12-09",
-  "last_updated": "6:07 PM ET",
-  "updated_at": "2026-12-09T23:07:28Z",
-  "sports": {}
+  "date": "2026-12-11",
+  "last_updated": "7:21 PM ET",
+  "updated_at": "2026-12-12T00:21:45Z",
+  "sports": {
+    "nba": {
+      "label": "NBA",
+      "date": "2026-12-11",
+      "last_updated": "7:21 PM ET",
+      "straight": {
+        "player_id": "4065648",
+        "player_name": "Jayson Tatum",
+        "team": "BOS",
+        "opponent": "SA",
+        "game_id": "401909456",
+        "line": "9+ REB",
+        "score": 87.36,
+        "tier": "A",
+        "reason": "Implied -100 | Zone AIM | Edge -0.62 | Hit% 50% | Proj 8.4 | Baseline 8.6 | USG 35% | MIN 34.9 | REB matchup 1.08x | H2H 0% vs SA (1g) | H2H avg 7.0 | Home boost | Status ACTIVE",
+        "market": "REB",
+        "implied_odds": "-100",
+        "value_zone": "aim",
+        "edge": -0.62,
+        "model_hit_rate": 0.5,
+        "lineup_status": "ACTIVE",
+        "team_star_outs": [],
+        "team_star_gtd": [],
+        "team_usage_boost": 1.0,
+        "team_lost_usage": 0.0
+      },
+      "twoLeg": [
+        {
+          "player_id": "4065648",
+          "player_name": "Jayson Tatum",
+          "team": "BOS",
+          "opponent": "SA",
+          "game_id": "401909456",
+          "line": "9+ REB",
+          "score": 87.36,
+          "tier": "A",
+          "reason": "Implied -100 | Zone AIM | Edge -0.62 | Hit% 50% | Proj 8.4 | Baseline 8.6 | USG 35% | MIN 34.9 | REB matchup 1.08x | H2H 0% vs SA (1g) | H2H avg 7.0 | Home boost | Status ACTIVE",
+          "market": "REB",
+          "implied_odds": "-100",
+          "value_zone": "aim",
+          "edge": -0.62,
+          "model_hit_rate": 0.5,
+          "lineup_status": "ACTIVE",
+          "team_star_outs": [],
+          "team_star_gtd": [],
+          "team_usage_boost": 1.0,
+          "team_lost_usage": 0.0
+        },
+        {
+          "player_id": "5104157",
+          "player_name": "Victor Wembanyama",
+          "team": "SA",
+          "opponent": "BOS",
+          "game_id": "401909456",
+          "line": "3+ AST",
+          "score": 80.42,
+          "tier": "A",
+          "reason": "Implied -133 | Zone AIM | Edge -0.19 | Hit% 57% | Proj 2.8 | Baseline 3.0 | USG 45% | MIN 33.1 | AST matchup 1.18x | H2H 100% vs BOS (1g) | H2H avg 3.0 | Status GTD | Stars GTD: Victor Wembanyama | Usage boost 1.09x",
+          "market": "AST",
+          "implied_odds": "-133",
+          "value_zone": "aim",
+          "edge": -0.19,
+          "model_hit_rate": 0.571,
+          "lineup_status": "GTD",
+          "team_star_outs": [],
+          "team_star_gtd": [],
+          "team_usage_boost": 1.089,
+          "team_lost_usage": 11.78
+        }
+      ],
+      "threeLeg": [
+        {
+          "player_id": "4065648",
+          "player_name": "Jayson Tatum",
+          "team": "BOS",
+          "opponent": "SA",
+          "game_id": "401909456",
+          "line": "9+ REB",
+          "score": 87.36,
+          "tier": "A",
+          "reason": "Implied -100 | Zone AIM | Edge -0.62 | Hit% 50% | Proj 8.4 | Baseline 8.6 | USG 35% | MIN 34.9 | REB matchup 1.08x | H2H 0% vs SA (1g) | H2H avg 7.0 | Home boost | Status ACTIVE",
+          "market": "REB",
+          "implied_odds": "-100",
+          "value_zone": "aim",
+          "edge": -0.62,
+          "model_hit_rate": 0.5,
+          "lineup_status": "ACTIVE",
+          "team_star_outs": [],
+          "team_star_gtd": [],
+          "team_usage_boost": 1.0,
+          "team_lost_usage": 0.0
+        },
+        {
+          "player_id": "5104157",
+          "player_name": "Victor Wembanyama",
+          "team": "SA",
+          "opponent": "BOS",
+          "game_id": "401909456",
+          "line": "3+ AST",
+          "score": 80.42,
+          "tier": "A",
+          "reason": "Implied -133 | Zone AIM | Edge -0.19 | Hit% 57% | Proj 2.8 | Baseline 3.0 | USG 45% | MIN 33.1 | AST matchup 1.18x | H2H 100% vs BOS (1g) | H2H avg 3.0 | Status GTD | Stars GTD: Victor Wembanyama | Usage boost 1.09x",
+          "market": "AST",
+          "implied_odds": "-133",
+          "value_zone": "aim",
+          "edge": -0.19,
+          "model_hit_rate": 0.571,
+          "lineup_status": "GTD",
+          "team_star_outs": [],
+          "team_star_gtd": [],
+          "team_usage_boost": 1.089,
+          "team_lost_usage": 11.78
+        }
+      ]
+    }
+  },
+  "ultimate_cook": {
+    "title": "Ultimate Cook",
+    "legs": [
+      {
+        "sport": "nba",
+        "player_id": "4065648",
+        "player_name": "Jayson Tatum",
+        "team": "BOS",
+        "opponent": "SA",
+        "market": "REB",
+        "line": "9+ REB",
+        "tier": "A",
+        "american_odds": "-100",
+        "decimal_odds": 2.0,
+        "sources": [
+          "2-leg",
+          "3-leg",
+          "straight"
+        ],
+        "status": "Pending"
+      },
+      {
+        "sport": "nba",
+        "player_id": "5104157",
+        "player_name": "Victor Wembanyama",
+        "team": "SA",
+        "opponent": "BOS",
+        "market": "AST",
+        "line": "3+ AST",
+        "tier": "A",
+        "american_odds": "-133",
+        "decimal_odds": 1.7519,
+        "sources": [
+          "2-leg",
+          "3-leg"
+        ],
+        "status": "Pending"
+      }
+    ],
+    "stake_usd": 10,
+    "priced_legs_count": 2,
+    "total_legs_count": 2,
+    "combined_american_odds": "+250",
+    "combined_decimal_odds": 3.5038,
+    "payout_usd": 35.04,
+    "header_summary": "$10 stake \u2192 $35.04 payout (computed from 2 of 2 priced legs)",
+    "status": "Pending",
+    "frozen_at": "2026-12-12T00:21:45Z"
+  }
 }
